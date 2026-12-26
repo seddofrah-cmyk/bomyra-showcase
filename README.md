@@ -35,6 +35,34 @@ AI conversations can contain useful answers, research, code, diagrams, and gener
 - Preview selected content and choose an export or copy format.
 - Keep an export history locally in the extension.
 
+
+## How to use BOMYRA
+
+Follow the workflow below to open the control panel, select conversation messages, review your selection, and export it in the format you need.
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="assets/images/workflow/01-bomyra-circles-filled-no-taskbar.png" alt="BOMYRA message selection and floating controls" width="100%">
+      <p><strong>Access the controls</strong><br><sub>Open BOMYRA and access the message-selection and export controls.</sub><br><sub>افتح BOMYRA للوصول إلى أدوات تحديد الرسائل والتصدير.</sub></p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="assets/images/workflow/02-bomyra-select-all-callout.png" alt="Select All conversation messages" width="100%">
+      <p><strong>Select All</strong><br><sub>Select all conversation messages in one action.</sub><br><sub>حدّد جميع رسائل المحادثة دفعة واحدة.</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="assets/images/workflow/03-bomyra-selection-review-callouts.png" alt="Selected message totals and Selected preview" width="100%">
+      <p><strong>Review your selection</strong><br><sub>Check the selected totals and review messages in Selected preview.</sub><br><sub>راجع إحصاءات التحديد والرسائل في نافذة المعاينة.</sub></p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="assets/images/workflow/04-bomyra-export-format-short.png" alt="BOMYRA export format menu and Export action" width="100%">
+      <p><strong>Choose a format and export</strong><br><sub>Choose an available format, then use Export to continue.</sub><br><sub>اختر صيغة التصدير المناسبة، ثم استخدم زر التصدير.</sub></p>
+    </td>
+  </tr>
+</table>
+
 ## Export and copy formats
 
 - Markdown
